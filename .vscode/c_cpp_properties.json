@@ -3,17 +3,14 @@
         {
             "name": "Win32",
             "includePath": [
-                "C:\\raylib\\include",
-                "C:\\mingw64\\include"
+                "${workspaceFolder}/**",
+                "C:/raylib/include",
+                "C:/mingw64/include"
             ],
-            "defines": [
-                "_DEBUG",
-                "UNICODE",
-                "_UNICODE"
-            ],
-            "compilerPath": "C:\\mingw64\\bin\\gcc.exe",
+            "defines": [],
+            "compilerPath": "C:/mingw64/bin/g++.exe",
             "cStandard": "c17",
-            "cppStandard": "gnu++17",
+            "cppStandard": "c++17",
             "intelliSenseMode": "windows-gcc-x64"
         }
     ],

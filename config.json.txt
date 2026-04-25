@@ -1,0 +1,7 @@
+{
+    "window": { "width": 800, "height": 600 },
+    "ball": { "radius": 8 },
+    "paddle": { "width": 100, "speed": 8 },
+    "game": { "initialLives": 3, "scorePerBrick": 10 },
+    "powerups": { "spawn_rate": 0.3 }
+}
